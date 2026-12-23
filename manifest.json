@@ -3,6 +3,6 @@
   "loading_order": 1,
   "js": "index.js",
   "css": "style.css",
-  "author": "Arcadia RPG / ChatGPT",
-  "version": "0.1.0"
+  "author": "Arcadia RPG / Waverest",
+  "version": "0.2.0"
 }
