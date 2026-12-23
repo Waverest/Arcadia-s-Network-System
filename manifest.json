@@ -1,0 +1,8 @@
+{
+  "display_name": "Arcadia Network",
+  "loading_order": 1,
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Arcadia RPG / ChatGPT",
+  "version": "0.1.0"
+}
